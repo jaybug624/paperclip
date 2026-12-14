@@ -131,7 +131,6 @@ export async function deriveProjectDefaultWorkspaceBinding(
   const projectWorkspaceId = await resolveProjectDefaultWorkspaceId(tx, {
     companyId: input.companyId,
     projectId: input.projectId,
-    policy: projectPolicy,
   });
   let workspaceSelection: TaskWorkspaceIntent | null = null;
   if (projectWorkspaceId && input.isolatedWorkspacesEnabled) {
