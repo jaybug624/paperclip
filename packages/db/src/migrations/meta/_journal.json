@@ -3774,6 +3774,13 @@
       "when": 1797278774187,
       "tag": "0540_even_stature",
       "breakpoints": true
+    },
+    {
+      "idx": 541,
+      "version": "7",
+      "when": 1797283230131,
+      "tag": "0541_fold_default_project_workspace_into_primary",
+      "breakpoints": true
     }
   ]
 }
